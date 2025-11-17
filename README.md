@@ -69,6 +69,19 @@
 
 <br/>
 
+<!-- Copy-paste in your Readme.md file -->
+
+<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=5777417" target="_blank" style="display: block" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=5777417&image_size=auto&color_scheme=dark" width="771" height="auto">
+    <img alt="Dashboard stats of @HabeebCycle" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=5777417&image_size=auto&color_scheme=light" width="771" height="auto">
+  </picture>
+</a>
+
+<!-- Made with [OSS Insight](https://ossinsight.io/) -->
+
+<br/>
+
 <a href="https://github.com/HabeebCycle">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=HabeebCycle&theme=buefy&show_icons=true" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HabeebCycle&theme=buefy&layout=compact" />
