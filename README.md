@@ -4,9 +4,9 @@
 
 - 😄 &nbsp; I - He - Him - His - We - Us
 - 🤔 &nbsp; Exploring new technologies and developing software solutions and quick hacks.
-- 🎓 &nbsp; Graduate of Engineering. Studying Data Science and Machine Learning at University of New England.
-- 🌱 &nbsp; Learning more about DevOps, Cloud Architecture, Systems Design and Artificial Intelligence.
-- ✍️ &nbsp; Pursuing Artificial Intelligence knowlegde and playing chess as hobbies/side hustles.
+- 🎓 &nbsp; Specialised in translating complex business requirements into robust, secure, and maintainable technical solutions.
+- 🌱 &nbsp; Involved in DevSecOps, Cloud Architecture, Systems Design and Artificial Intelligence.
+- ✍️ &nbsp; Pursuing Artificial Intelligence knowledge and playing chess as hobbies/side hustles.
 - ⚡ &nbsp; There are two ways to write error-free codes; only the third one works
 - <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30"> &nbsp; The commandant, and her soldiers <em><b>I love my family!</b> 😊</em>
 
