@@ -5,7 +5,6 @@
 - 😄 &nbsp; I - He - Him - His - We - Us
 - 🤔 &nbsp; Exploring new technologies and developing software solutions and quick hacks.
 - 🎓 &nbsp; Graduate of Engineering. Studying Data Science and Machine Learning at University of New England.
-- 💼 &nbsp; Working as a Software Engineer at Scopesuite Pty Ltd in Sydney CBD.
 - 🌱 &nbsp; Learning more about DevOps, Cloud Architecture, Systems Design and Artificial Intelligence.
 - ✍️ &nbsp; Pursuing Artificial Intelligence knowlegde and playing chess as hobbies/side hustles.
 - ⚡ &nbsp; There are two ways to write error-free codes; only the third one works
